@@ -16,32 +16,27 @@ The Will plugin creates, reads, and manages `WILL.md` files that capture your cu
 
 ## Installation
 
-### Option 1: Clone and Use Directly
+### Via cc-marketplace (Recommended)
 
-Clone this repository and use Claude Code from within it:
+This plugin is available in the [mjbellantoni/cc-marketplace](https://github.com/mjbellantoni/cc-marketplace).
 
-```bash
-git clone https://github.com/YOUR_USERNAME/will-claude.git
-cd will-claude
-claude
+Add the marketplace to your Claude Code plugins directory, then enable the will plugin in your project's `.claude/settings.json`:
+
+```json
+{
+  "enabledPlugins": {
+    "will@mjb-plugins": true
+  }
+}
 ```
 
-The plugin is automatically available since it's at the repo root.
+### Manual Installation
 
-### Option 2: Install to Claude Code Plugins Directory
-
-Install globally for use in any project:
+Clone this repository and symlink it to your plugins directory:
 
 ```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/will-claude.git
-
-# Create plugins directory if it doesn't exist
+git clone https://github.com/mjbellantoni/will-claude.git
 mkdir -p ~/.claude/plugins
-
-# Copy or symlink the plugin
-cp -r will-claude ~/.claude/plugins/will
-# OR symlink for easier updates:
 ln -s /path/to/will-claude ~/.claude/plugins/will
 ```
 
@@ -194,16 +189,16 @@ Remove WILL.md when work is complete.
 
 ## Brivlo Integration
 
-This plugin includes brivlo event integration for analytics and workflow tracking. If the brivlo plugin is available, events are sent for:
+This plugin includes [brivlo](https://github.com/mjbellantoni/brivlo) event integration for analytics and workflow tracking. If the [brivlo-claude](https://github.com/mjbellantoni/brivlo-claude) plugin is available, events are sent for:
 - `will:read` - When resuming from a handoff
 - `will:write` - When creating a handoff
 - `will:cleanup` - When removing a handoff
 
-No action required - this happens automatically if brivlo is installed.
+No action required - this happens automatically if brivlo-claude is installed.
 
 ## Contributing
 
-Issues and pull requests welcome at https://github.com/YOUR_USERNAME/will-claude
+Issues and pull requests welcome at https://github.com/mjbellantoni/will-claude
 
 ## License
 
