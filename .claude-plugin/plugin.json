@@ -1,0 +1,8 @@
+{
+  "name": "will",
+  "description": "Session handoff system for Claude Code - create, read, and cleanup WILL.md files to maintain continuity across Claude instances",
+  "version": "1.0.0",
+  "author": {
+    "name": "mjb"
+  }
+}
