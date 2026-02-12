@@ -1,0 +1,16 @@
+# Will files (these are session-specific)
+WILL.md
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
