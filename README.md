@@ -66,7 +66,7 @@ Claude will create `WILL.md` in your project root containing:
 - Next steps to continue
 - Key files and context
 - Open questions or blockers
-- A ready-to-use prompt for resumption
+- The resumption prompt, always the line "Read your will"
 
 ### 2. Reading the Will (Resume Work)
 
@@ -157,8 +157,7 @@ middleware is next.
 
 ## Prompt to Continue
 
-"Read the will and continue implementing the auth middleware
-as described in Next Steps."
+> Read your will
 ```
 
 ## Skills Reference
