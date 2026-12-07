@@ -68,14 +68,14 @@ Create `WILL.md` in the project root with this structure:
 
 ## Prompt to Continue
 
-[A ready-to-use prompt the user can give to the next Claude instance to resume work]
+> Read your will
 ```
+
+Write the Prompt to Continue section exactly as shown, with no other text. The next instance resumes on that one line. Put every step-specific direction in Next Steps.
 
 ### Phase 3: Confirm
 
 Report: "Will written to WILL.md - ready for handoff"
-
-Optionally show the "Prompt to Continue" section so user can copy it.
 
 ## Red Flags
 
@@ -83,7 +83,7 @@ If you catch yourself doing these, STOP:
 
 - **Being vague** - Be specific about files, line numbers, exact state
 - **Assuming context** - The next instance knows NOTHING about this session
-- **Skipping the prompt** - The continuation prompt is the most important part
+- **Writing a custom continuation prompt** - Prompt to Continue is always "Read your will"; directions belong in Next Steps
 - **Including conversation transcript** - Summarize, don't dump
 - **Forgetting timestamps** - The next instance needs to know how stale this is
 
